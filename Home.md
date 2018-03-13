@@ -1,1 +1,1 @@
-Welcome to the Design-Integration wiki!
+Welcome to the Commerce7 Platform Design-Integration wiki!
