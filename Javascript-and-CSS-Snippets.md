@@ -1,4 +1,4 @@
-## Add the Commerce7 Javascript and CSS snippets to every html page or layout on your site.
+## Include the Commerce7 Javascript and CSS snippets to every html page or layout on your site.
 
 ### CSS
 
