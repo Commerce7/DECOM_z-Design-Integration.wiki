@@ -4,7 +4,7 @@
 
 Add the following snippet just above the closing `</head>` tag.
 
-`<link href="https://cdn.commerce7.com/beta/commerce7.css" rel="stylesheet">`
+    <link href="https://cdn.commerce7.com/beta/commerce7.css" rel="stylesheet">
 
 ### Javascript
 
