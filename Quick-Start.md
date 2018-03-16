@@ -31,4 +31,13 @@ Side cart where you want a cart to show on a page.
 
     <div id="c7-sideCart></div>
 
- 
+## Create the following routes inside your CMS.
+
+Commerce7 places content in the `<div id="c7-content"></div>` based on the URL of the page.
+
+/collection - for all product lists
+/product - for all product details
+/profile - for all pages under the user profile
+/cart - for the cart page
+/checkout - for the checkout area
+/club - for the club signup.
