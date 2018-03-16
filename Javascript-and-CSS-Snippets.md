@@ -12,6 +12,6 @@ Add the following snippets just above the closing `</body>` tag. Replace the ten
 
     <script type="text/javascript" src="https://cdn.commerce7.com/beta/c7manifest.js"></script>
     <script type="text/javascript" src="https://cdn.commerce7.com/beta/c7vendor.js"></script>
-    <script type="text/javascript" src="https://cdn.commerce7.com/beta/commerce7.js" id="c7-javascript" data-element="**tenantId**"></script>
+    <script type="text/javascript" src="https://cdn.commerce7.com/beta/commerce7.js" id="c7-javascript" data-tenant="**tenantId**"></script>
 
 
