@@ -20,12 +20,15 @@ Add the following snippets just above the closing `</body>` tag. Replace the ten
 ## Include the Commerce7 <div> tags to you to your page.
 
 Main content (such as the product list, drilldown, checkout, cart)
+
     <div id="c7-content"></div>
 
 Login/Logout at the top of the page. (Will output "Hello Andrew | Logout") for a logged in user.
+
     <div id="c7-userTools></div>
 
 Side cart where you want a cart to show on a page.
+
     <div id="c7-sideCart></div>
 
  
