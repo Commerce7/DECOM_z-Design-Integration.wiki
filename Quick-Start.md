@@ -2,11 +2,11 @@
 # Quick Start
 * [Include Commerce7 JS/CSS snippets](https://github.com/Commerce7/Design-Integration/wiki/Javascript-and-CSS-Snippets)
 
-## Include the Commerce7 Javascript and CSS snippets to every html page or layout on your site.
+## Include the Commerce7 Javascript and CSS snippets to every page on your site.
 
 ### CSS
 
-Add the following snippet just above the closing `</head>` tag.
+Add the following snippet to the `</head>` tag.
 
     <link href="https://cdn.commerce7.com/beta/commerce7.css" rel="stylesheet">
 
