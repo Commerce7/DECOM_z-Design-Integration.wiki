@@ -1,6 +1,5 @@
 
 # Quick Start
-* [Include Commerce7 JS/CSS snippets](https://github.com/Commerce7/Design-Integration/wiki/Javascript-and-CSS-Snippets)
 
 ## Include the Commerce7 Javascript and CSS snippets to every page on your site.
 
