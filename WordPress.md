@@ -9,3 +9,5 @@ In Tools / Redirections
 - Set Target URL to /profile/
 - Set Group to Redirections
 
+![Redirections](https://images.commerce7.com/platform/wiki/redirections.png)
+
