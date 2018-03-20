@@ -15,7 +15,7 @@ Add the following snippets above the closing `</body>` tag. Replace the tenantId
 
     <script type="text/javascript" src="https://cdn.commerce7.com/beta/c7manifest.js"></script>
     <script type="text/javascript" src="https://cdn.commerce7.com/beta/c7vendor.js"></script>
-    <script type="text/javascript" src="https://cdn.commerce7.com/beta/commerce7.js" id="c7-javascript" data-tenant="{{tenantId}}"></script>
+    <script type="text/javascript" src="https://cdn.commerce7.com/beta/commerce7.js" id="c7-javascript" data-tenant="tenantId"></script>
 
 ## Include the Commerce7 `<div>` tags to you to your page.
 
