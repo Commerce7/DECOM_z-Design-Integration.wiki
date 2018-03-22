@@ -35,7 +35,7 @@ Side cart where you want a cart to show on a page.
 
 Commerce7 places content in the `<div id="c7-content"></div>` based on the URL of the page.
 
-* /collection/* - for all product lists
+* /collection/{slug} - for all product lists
 * /product/* - for all product details
 * /profile/* - for all pages under the user profile
 * /cart - for the cart page
