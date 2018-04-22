@@ -13,7 +13,7 @@ Add the following snippet to the `</head>` tag.
 
 Add the following snippets above the closing `</body>` tag. Replace the tenantId with the id provided to you.
 
-    <script type="text/javascript" src="https://cdn.commerce7.com/beta/c7.js" id="c7-javascript" data-tenant="tenantId"></script>
+    <script type="text/javascript" src="https://cdn.commerce7.com/beta/commerce7.js" id="c7-javascript" data-tenant="tenantId"></script>
 
 ## Login/Logout at the top of the page. 
 
