@@ -19,11 +19,11 @@ Add the following snippets above the closing `</body>` tag. Replace the tenantId
 
 (Will output "Hello Andrew | Logout") for a logged in user.
 
-    <div id="c7-login></div>
+    <div id="c7-login"></div>
 
 ## Side cart where you want a cart to show on a page.
 
-    <div id="c7-cart></div>
+    <div id="c7-cart"></div>
 
 ## Output a list of products on a homepage or other page.
 
