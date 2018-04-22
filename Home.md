@@ -25,11 +25,11 @@ Main content (such as the product list, drilldown, checkout, cart)
 
 Login/Logout at the top of the page. (Will output "Hello Andrew | Logout") for a logged in user.
 
-    <div id="c7-userTools></div>
+    <div id="c7-login"></div>
 
 Side cart where you want a cart to show on a page.
 
-    <div id="c7-sideCart></div>
+    <div id="c7-cart"></div>
 
 ## Create the following routes inside your CMS.
 
