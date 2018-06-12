@@ -2,6 +2,8 @@ Use a custom HTML template for a product, or for a collection of products.
 
 In the admin, hit Developer > Product Templates.  Add a new template, select either `Collection` or `Product` type, and insert your HTML.
 
+To enable your template, check the box to make it the default template. If no templates are checked, it will use the default system template.
+
 ## Product Detail
 For a Product template, use the c7 tags to show your product information:
 
