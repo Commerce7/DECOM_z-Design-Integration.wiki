@@ -8,7 +8,6 @@ For a Product template, use the c7 tags to show your product information:
 ```
 <div>
   <c7-product-image>
-  <c7-product-image>
   <h2><c7-product-title></h2>
   <p><c7-product-content></p>
 </div>
