@@ -1,0 +1,52 @@
+Use a custom HTML template for a product, or for a collection of products.
+
+In the admin, hit Developer > Product Templates.  Add a new template, select either `Collection` or `Product` type, and insert your HTML.
+
+## Collection
+For a Collection, you must use a `<c7-products>` tag as a wrapper, using `start` and `end` attributes to indicate which products to list. Each product will follow the pattern of your template. You can also use c7 tags to show product information.
+
+For example, this will show the first 4 products:
+```
+<c7-products start="1" end="4">
+  <div>
+    <h2><c7-product-title></h2>
+    <p><c7-product-teaser></p>
+    <c7-addToCart>
+  </div>
+</c7-products>
+```
+
+## Product Detail
+For a Product template, use the c7 tags to show your product information:
+
+```
+<div>
+  <c7-product-image>
+  <h2><c7-product-title></h2>
+  <p><c7-product-teaser></p>
+</div>
+```
+
+## Conditional Tags
+To conditionally add product information, use the `<c7-if>` tag, adding the property to check for:
+```
+<c7-products start="1" end="4">
+  ...
+  <c7-if product-subtitle>
+   <h3><c7-product-subtitle></h3>
+  </c7-if>
+ ...
+</c7-products>
+```
+
+***
+
+### Available Product Tags:
+* `<c7-product-title>`
+* `<c7-product-subtitle>`
+* `<c7-product-image>`
+* `<c7-product-teaser>`
+* `<c7-product-content>`
+* `<c7-product-wine>`
+* `<c7-addtocart>` (Collection type only)
+
