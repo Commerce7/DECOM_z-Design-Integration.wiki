@@ -50,5 +50,5 @@ To conditionally add product information, use the `<c7-if>` tag, adding the prop
 * `<c7-product-teaser>`
 * `<c7-product-content>`
 * `<c7-product-wine>`
-* `<c7-addtocart>` (Collection type only)
+* `<c7-addtocart>`
 
