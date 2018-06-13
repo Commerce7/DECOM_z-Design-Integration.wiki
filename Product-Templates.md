@@ -12,6 +12,8 @@ For a Product template, use the c7 tags to show your product information:
   <c7-product-image>
   <h2><c7-product-title></h2>
   <c7-product-content>
+  <c7-product-wine>
+  <c7-product-add-to-cart>
 </div>
 ```
 
@@ -41,7 +43,20 @@ To conditionally add product information, use the `<c7-if>` tag, adding the prop
 </c7-products>
 ```
 
+## Wine Information
+To show all of the wine attributes, use the `<c7-product-wine>` tag. Alternatively, show individual pieces of wine information using the format `<c7-product-wine-[info]>`
+```
+// all of the wine information
+<c7-product-wine>
+
+...
+
+// show just the wine varietal
+<c7-product-wine-varietal>
+```
+
 ***
+
 
 ### Available Product Tags:
 * `<c7-product-title>`
@@ -62,7 +77,9 @@ If you want to show a product meta attribute to highlight your product, you can 
 Your custom tag should follow this format: `<c7 product-meta-[title]>`
 
 If your meta field is called "badge", and the value is "Award Winner", your custom tag would look like this: 
-`<c7 product-meta-badge="Award Winner">`
+```
+<c7 product-meta-badge="Award Winner">
+```
 
 It is recommended to use the conditional tags to check for your meta attributes before hand:
 ```
