@@ -24,7 +24,7 @@ For example, this will show the first 4 products:
   <div>
     <h2><c7-product-title></h2>
     <p><c7-product-teaser></p>
-    <c7-addToCart>
+    <c7-product-add-to-cart>
   </div>
 </c7-products>
 ```
@@ -50,5 +50,5 @@ To conditionally add product information, use the `<c7-if>` tag, adding the prop
 * `<c7-product-teaser>`
 * `<c7-product-content>`
 * `<c7-product-wine>`
-* `<c7-addtocart>`
+* `<c7-product-add-to-cart>`
 
