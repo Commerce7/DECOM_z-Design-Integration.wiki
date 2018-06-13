@@ -2,7 +2,7 @@ Use a custom HTML template for a product, or for a collection of products.
 
 In the admin, hit Developer > Product Templates.  Add a new template, select either `Collection` or `Product` type, and insert your HTML.
 
-To enable your template, check the box below the content field while editing. If no template is checked, it will use the default system template.
+To enable your template, check the Is Default box below the content field while editing to make it a default or apply the template on a specific Collection or Product by editing that Collection or Product. If no template is marked default, it will use the default system template.
 
 ## Product Detail
 For a Product template, use the c7 tags to show your product information:
@@ -43,6 +43,13 @@ To conditionally add product information, use the `<c7-if>` tag, adding the prop
 </c7-products>
 ```
 
+You may also use the `<c7-if>` tag to check for equality.  For example:
+```
+  <c7-if product-meta-badge="Award Winner">
+   <span class="c7-badge c7-badge--award">Award Winning</span>
+  </c7-if>
+```
+
 ## Wine Information
 To show all of the wine attributes, use the `<c7-product-wine>` tag. Alternatively, show individual pieces of wine information using the format `<c7-product-wine-[info]>`
 ```
@@ -65,8 +72,13 @@ To show all of the wine attributes, use the `<c7-product-wine>` tag. Alternative
 * `<c7-product-teaser>`
 * `<c7-product-content>`
 * `<c7-product-wine>`
+* `<c7-product-wine-type>`
+* `<c7-product-wine-varietal>`
+* `<c7-product-wine-country>`
+* `<c7-product-wine-region>`
+* `<c7-product-wine-appellation>`
+* `<c7-product-wine-vintage>`
 * `<c7-product-add-to-cart>`
-
 
 ***
 
@@ -74,14 +86,14 @@ To show all of the wine attributes, use the `<c7-product-wine>` tag. Alternative
 ## Custom Tags
 If you want to show a product meta attribute to highlight your product, you can insert a c7 tag with that meta field's title.
 
-Your custom tag should follow this format: `<c7 product-meta-[title]>`
+Your custom tag should follow this format: `<c7 product-meta-[code]>`
 
-If your meta field is called "badge", and the value is "Award Winner", your custom tag would look like this: 
+If your meta data code is called "badge", your custom tag would look like this: 
 ```
-<c7 product-meta-badge="Award Winner">
+<c7 product-meta-badge>
 ```
 
-It is recommended to use the conditional tags to check for your meta attributes before hand:
+A great way to merchandise your site is to use meta data combined with conditional equality check.  For example:
 ```
   ...
   <c7-if product-meta-badge="Award Winning">
