@@ -144,7 +144,7 @@ It is recommended to use the conditional tags to check for your meta attributes 
 </c7-products>
 ```
 
-## Default Product Template Example
+## Product Template Example
 ```
 <div class="c7-product-detail">
   <div class="c7-product-detail__titles">
