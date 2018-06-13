@@ -91,7 +91,7 @@ It is recommended to use the conditional tags to check for your meta attributes 
 
 ```
 
-## Collection Template Example
+## Example Collection Template
 ```
 <c7-products start="1" end="1">
   <div class="c7-product c7-product--featured">
@@ -144,7 +144,7 @@ It is recommended to use the conditional tags to check for your meta attributes 
 </c7-products>
 ```
 
-## Product Template Example
+## Example Product Template
 ```
 <div class="c7-product-detail">
   <div class="c7-product-detail__titles">
