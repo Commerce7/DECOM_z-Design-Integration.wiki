@@ -11,7 +11,7 @@ For a Product template, use the c7 tags to show your product information:
 <div>
   <c7-product-image>
   <h2><c7-product-title></h2>
-  <p><c7-product-content></p>
+  <c7-product-content>
 </div>
 ```
 
@@ -52,3 +52,108 @@ To conditionally add product information, use the `<c7-if>` tag, adding the prop
 * `<c7-product-wine>`
 * `<c7-product-add-to-cart>`
 
+
+***
+
+
+## Custom Tags
+If you want to show a product meta attribute to highlight your product, you can insert a c7 tag with that meta field's title.
+
+Your custom tag should follow this format: `<c7 product-meta-[title]>`
+
+If your meta field is called "badge", and the value is "Award Winner", your custom tag would look like this: 
+`<c7 product-meta-badge="Award Winner">`
+
+It is recommended to use the conditional tags to check for your meta attributes before hand:
+```
+  ...
+  <c7-if product-meta-badge="Award Winning">
+    <span class="c7-badge c7-badge--award">Award Winning</span>
+  </c7-if>
+ ...
+
+```
+
+## Collection Template Example
+```
+<c7-products start="1" end="1">
+  <div class="c7-product c7-product--featured">
+    <c7-if product-image>
+      <div class="c7-product__photo">
+        <c7-if product-meta-badge="Award Winning">
+          <span class="c7-badge c7-badge--award">Award Winning</span>
+        </c7-if>
+        <c7-product-image>
+      </div>
+    </c7-if>
+    <div class="c7-product__info">
+      <h3 class="c7-product__title c7-title">
+        <c7-product-title>
+      </h3>
+      <c7-if product-subtitle>
+        <div class="c7-product-detail__subtitle c7-subtitle">
+          <c7-product-subtitle>
+        </div>
+      </c7-if>
+      <div class="c7-product__teaser">
+        <p><c7-product-teaser></p>
+      </div>
+      <c7-product-add-to-cart>
+    </div>
+  </div>
+  </c7-products>
+  <c7-products start="2">
+  <div class="c7-product">
+    <div class="c7-product__photo">
+      <c7-if product-meta-badge="New">
+        <span class="c7-badge c7-badge--new">New</span>
+      </c7-if>
+      <c7-if product-meta-badge="Limited Quantity">
+        <span class="c7-badge c7-badge--limited">Limited Quantity</span>
+      </c7-if>
+      <c7-product-image>
+    </div>
+
+    <div class="c7-product__info">
+      <h3 class="c7-product__title c7-title">
+        <c7-product-title>
+      </h3>
+      <div class="c7-product__teaser">
+        <p><c7-product-teaser></p>
+      </div>
+      <c7-product-add-to-cart>
+    </div>
+  </div>
+</c7-products>
+```
+
+## Default Product Template Example
+```
+<div class="c7-product-detail">
+  <div class="c7-product-detail__titles">
+    <h1><c7-product-title></h1>
+    <c7-if product-subtitle>
+      <div class="c7-product-detail__subtitle c7-subtitle">
+        <c7-product-subtitle>
+      </div>
+    </c7-if>
+  </div>
+  <div class="c7-product-detail__photo">
+    <c7-if product-meta-badge="Award Winning">
+      <span class="c7-badge c7-badge--award">Award Winning</span>
+    </c7-if>
+    <c7-if product-meta-badge="New">
+      <span class="c7-badge c7-badge--new">New</span>
+    </c7-if>
+    <c7-if product-meta-badge="Limited Quantity">
+      <span class="c7-badge c7-badge--limited">Limited Quantity</span>
+    </c7-if>
+    <c7-product-image>
+  </div>
+  <div class="c7-product-detail__info">
+    <c7-product-add-to-cart>
+    <c7-product-content>
+    <c7-product-wine>
+  </div>
+</div>
+```
