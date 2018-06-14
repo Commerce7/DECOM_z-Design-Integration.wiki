@@ -96,10 +96,12 @@ If your meta data code is called "badge", your custom tag would look like this:
 
 A great way to merchandise your site is to use meta data combined with conditional equality check.  For example:
 ```
-  ...
+ ...
+
   <c7-if product-meta-badge="Award Winning">
     <span class="c7-badge c7-badge--award">Award Winning</span>
   </c7-if>
+
  ...
 
 ```
