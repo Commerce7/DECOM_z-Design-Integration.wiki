@@ -52,6 +52,7 @@ You may also use the `<c7-if>` tag to check for equality.  For example:
 
 ## Wine Information
 To show all of the wine attributes, use the `<c7-product-wine>` tag. Alternatively, show individual pieces of wine information using the format `<c7-product-wine-[info]>`
+
 ```
 // all of the wine information
 <c7-product-wine>
