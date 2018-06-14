@@ -103,7 +103,6 @@ A great way to merchandise your site is to use meta data combined with condition
   </c7-if>
 
  ...
-
 ```
 
 ## Example Collection Template
