@@ -87,11 +87,11 @@ To show all of the wine attributes, use the `<c7-product-wine>` tag. Alternative
 ## Custom Tags
 If you want to show a product meta attribute to highlight your product, you can insert a c7 tag with that meta field's title.
 
-Your custom tag should follow this format: `<c7 product-meta-[code]>`
+Your custom tag should follow this format: `<c7-product-meta-[code]>`
 
 If your meta data code is called "badge", your custom tag would look like this: 
 ```
-<c7 product-meta-badge>
+<c7-product-meta-badge>
 ```
 
 A great way to merchandise your site is to use meta data combined with conditional equality check.  For example:
