@@ -39,3 +39,8 @@ Commerce7 places content in the `<div id="c7-content"></div>` based on the URL o
 * /cart - for the cart page
 * /checkout/* - for the checkout area
 * /club/* - for the club signup.
+
+## Ensure you have a few basic pages (or edit website messages to link somewhere else0.
+
+* /privacy - Our checkout and club signup link to your privacy page.
+* /terms - Our checkout and club signup link to your terms and conditions page.
