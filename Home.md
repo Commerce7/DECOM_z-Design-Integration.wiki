@@ -40,7 +40,9 @@ Commerce7 places content in the `<div id="c7-content"></div>` based on the URL o
 * /checkout/* - for the checkout area
 * /club/* - for the club signup.
 
-## Ensure you have a few basic pages (or edit website messages to link somewhere else0.
+## Ensure you have a few basic pages 
+
+Our system sometimes links to your CMS pages.  Setup the routes below or edit website messages to link an alternate location.
 
 * /privacy - Our checkout and club signup link to your privacy page.
 * /terms - Our checkout and club signup link to your terms and conditions page.
