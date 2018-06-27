@@ -29,10 +29,10 @@ Add the following snippets above the closing `</body>` tag. Replace the tenantId
 
 Make sure you inject your collection slug in the data-collection-slug.
 
-    <div id="c7-product-collection" data-collection-slug="slug"></div>
+    <div class="c7-product-collection" data-collection-slug="slug"></div>
 
 ## Create a "buy" button on a product where the product is designed in the CMS.
 
 Make sure you inject your sku in the data-sku.
 
-    <div id="c7-buy-variant" data-sku="sku"></div>
+    <div class="c7-buy-variant" data-sku="sku"></div>
