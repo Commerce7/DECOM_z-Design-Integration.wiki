@@ -11,7 +11,10 @@ Add the following snippet to the `</head>` tag.
 
 ### Javascript
 
-Add the following snippets above the closing `</body>` tag. Replace the tenantId with the id provided to you.
+Add the following snippets above the closing `</body>` tag. 
+
+Replace the data-tenant **(tenantId)** with your tenantId. You can get the tenantId from the Commerce7 admin panel, it is the first part of the URL. 
+eg. https://jason-demo-site.admin.platform.commerce7.com/ tenantID = **jason-demo-site**
 
     <script type="text/javascript" src="https://cdn.commerce7.com/beta/commerce7.js" id="c7-javascript" data-tenant="tenantId"></script>
 
