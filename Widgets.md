@@ -36,3 +36,13 @@ Make sure you inject your collection slug in the data-collection-slug.
 Make sure you inject your sku in the data-sku.
 
     <div class="c7-buy-variant" data-sku="sku"></div>
+
+## Subscribe form anywhere on your site.
+
+If you just want email use something like this
+
+    <div class="c7-subscribe"></div>
+
+If you want firstname, lastname, and email try something like this
+
+    <div class="c7-subscribe" data-has-name-fields="true"></div>
