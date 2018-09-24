@@ -80,6 +80,7 @@ To show all of the wine attributes, use the `<c7-product-wine>` tag. Alternative
 * `<c7-product-wine-appellation>`
 * `<c7-product-wine-vintage>`
 * `<c7-product-add-to-cart>`
+* `<c7-product-allocation>`
 * `<c7-product-link>Link text here</c7-product-link>`
 
 ***
