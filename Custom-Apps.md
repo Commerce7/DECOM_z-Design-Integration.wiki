@@ -17,60 +17,61 @@ Furthermore you want to embed the reviews right below the product title and abov
 
 The following code is simplified.  A try/catch and error handling has been removed.
 
-`const tenant = '<tenant>';
+```
+const tenant = 'tenant';
 const apiUrl = 'https://api.commerce7.com';
 
 //We use jQuery to make it easier for the designer implementing
 //Typically we do not recommend jQuery 
 
-`jQuery(document).ready($ => {`
+jQuery(document).ready($ => {
   
-  `// Lets find the product slug from the URL`
-  `const pathArray = window.location.pathname.split('/');`
-  `const marketingUrl = pathArray[pathArray.length - 1];`
+  // Lets find the product slug from the URL
+  const pathArray = window.location.pathname.split('/');
+  const marketingUrl = pathArray[pathArray.length - 1];
 
-  `// Let's retrieve the product from Commerce7`
-  `$.ajax({`
-    `url: `${apiUrl}/beta/product-for-web/${marketingUrl}`,`
-    `headers: { tenant }`
-  `}).done(product => {`
+  // Let's retrieve the product from Commerce7
+  $.ajax({
+    url: `${apiUrl}/beta/product-for-web/${marketingUrl}`,
+    headers: { tenant }
+  }).done(product => {
     
-    `// Now that we have the product - let's find the powerReviewPageId in the meta data`
-    `const metaDataElement = product.metaData.find(`
-      `metaData => metaData.code === 'power-review-page-id'`
-    `);`
-    `const powerReviewPageId = metaDataElement.value;`
+    // Now that we have the product - let's find the powerReviewPageId in the meta data
+    const metaDataElement = product.metaData.find(
+      metaData => metaData.code === 'power-review-page-id'
+    );`
+    const powerReviewPageId = metaDataElement.value;
 
-    `// Because React loads after the page load `
-    `// we have to figure out when the power review-div are inserted into the page`
+    // Because React loads after the page load
+    // we have to figure out when the power review-div are inserted into the page
 
-    `let isPRDivRendered = 0;`
-    `document.addEventListener(`
-      `'DOMNodeInserted',`
-      `() => {`
+    let isPRDivRendered = 0;
+    document.addEventListener(
+      'DOMNodeInserted',
+      () => {
 
-        `// we look for the div id="pr-reviewsnippet" in the dom - `
-        `// once its there we render out the PowerReview`
+        // we look for the div id="pr-reviewsnippet" in the dom - 
+        // once its there we render out the PowerReview`
 
-        `if ($('#pr-reviewsnippet').length && isPRDivRendered === 0) {`
-          `isPRDivRendered = 1;`
-          `POWERREVIEWS.display.render({`
-            `api_key: '<API Key>',`
-            `locale: 'en_US',`
-            `merchant_group_id: '<Merchant Group Id>',`
-            `merchant_id: '<Merchand Id>',`
-            `page_id: powerReviewPageId,`
-            `components: {`
-              `ReviewSnippet: 'pr-reviewsnippet',`
-              `ReviewDisplay: 'pr-reviewdisplay'`
-            `}`
-          `});`
-        `}`
-      `},`
-      `false`
-    `);`
-  `});`
-`});`
-`
+        if ($('#pr-reviewsnippet').length && isPRDivRendered === 0) {
+          isPRDivRendered = 1;
+          POWERREVIEWS.display.render({
+            api_key: '<API Key>',
+            locale: 'en_US',
+            merchant_group_id: '<Merchant Group Id>',
+            merchant_id: '<Merchand Id>',
+            page_id: powerReviewPageId,
+            components: {
+              ReviewSnippet: 'pr-reviewsnippet',
+              ReviewDisplay: 'pr-reviewdisplay'
+            }
+          });
+        }
+      },
+      false
+    );
+  });
+});
+```
 
 Questions?  Reach out to support@commerce7.com or hit us on slack.
