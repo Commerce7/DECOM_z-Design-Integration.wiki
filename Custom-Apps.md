@@ -17,12 +17,13 @@ Furthermore you want to embed the reviews right below the product title and abov
 
 The following code is simplified.  A try/catch and error handling has been removed.
 
-`
-const tenant = '<tenant>';
-const apiUrl = 'https://api.commerce7.com';
+``
+```
+`const tenant = '<tenant>';`
+`const apiUrl = 'https://api.commerce7.com';`
 
-//We use jQuery to make it easier for the designer implementing
-//Typically we do not recommend jQuery 
+`//We use jQuery to make it easier for the designer implementing`
+`//Typically we do not recommend jQuery `
 
 jQuery(document).ready($ => {
   
