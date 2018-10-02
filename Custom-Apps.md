@@ -1,5 +1,5 @@
 
-# Custom Apps
+# Building a Front End Custom App and Embedding into Commerce7 Widgets
 
 Let's assume you want a custom app to display on every product.  For example you want to install a reviews/rating widget from a company like https://www.powerreviews.com/.  You want each review to be product specific.  
 
