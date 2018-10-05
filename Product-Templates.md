@@ -50,6 +50,22 @@ You may also use the `<c7-if>` tag to check for equality.  For example:
   </c7-if>
 ```
 
+You can also add a ! to signify not.  For example.
+```
+<c7-products start="1" end="4">
+  ...
+  <c7-if !product-subtitle>
+   <h3>No Subtitle</h3>
+  </c7-if>
+ ...
+</c7-products>
+```
+```
+  <c7-if !product-meta-badge="Award Winner">
+   <span class="c7-badge c7-badge--award">Not an Award Winner</span>
+  </c7-if>
+```
+
 ## Wine Information
 To show all of the wine attributes, use the `<c7-product-wine>` tag. Alternatively, show individual pieces of wine information using the format `<c7-product-wine-[info]>`
 
