@@ -46,8 +46,8 @@ Commerce7 places content in the `<div id="c7-content"></div>` based on the URL o
 
 If you intend to do reservations please also add
 
-* reservation/availability - for the reservation availability page
-* reservation/checkout/* - for the reservation checkout
+* /reservation/availability - for the reservation availability page
+* /reservation/checkout/* - for the reservation checkout
 
 ## Ensure you have a few basic pages 
 
