@@ -1,7 +1,7 @@
 
 # Support
 
-Commerce7 does not provide design support.  If you need support outside of the documentation, there are 3rd party designers who offer paid support. Contact either:
+Commerce7 does not provide design support.  If you need support outside of this documentation, there are 3rd party designers who offer paid support. Contact either:
 
 * WineWorks: peter@wineworks.co
 * WineGlass Marketing: service@wineglassmarketing.com
