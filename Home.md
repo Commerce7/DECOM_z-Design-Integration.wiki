@@ -1,4 +1,13 @@
 
+#Support
+
+Commerce7 does not provide design support.  If you need support outside of the documentation, there are 3rd party designers who offer paid support. Contact either:
+
+* WineWorks: peter@wineworks.co
+* WineGlass Marketing: service@wineglassmarketing.com
+
+To suggest changes to this documentation please email andrew@commerce7.com
+
 # Quick Start
 
 ## Include the Commerce7 Javascript and CSS snippets to every page on your site.
