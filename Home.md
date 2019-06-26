@@ -1,5 +1,5 @@
 
-# Support
+## Support
 
 Commerce7 does not provide design support.  If you need support outside of this documentation, there are 3rd party designers who offer paid support. Contact either:
 
@@ -7,6 +7,9 @@ Commerce7 does not provide design support.  If you need support outside of this 
 * WineGlass Marketing: service@wineglassmarketing.com
 
 To suggest changes to this documentation please email andrew@commerce7.com
+
+***
+
 
 # Quick Start
 
